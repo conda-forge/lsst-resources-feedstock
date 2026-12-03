@@ -1,4 +1,4 @@
-{% set version = "30.2026.4200" %}
+{% set version = "30.2026.4900" %}
 {% set python_min = "3.11.0" %}
 
 package:
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/l/lsst-resources/lsst_resources-{{ version }}.tar.gz
-  sha256: 2c0a7fcdd83ddb56383b1ccbb03c074cca1a331fa648270afb85918a4c6eddf8
+  sha256: 8624634ae1f956ec058f64c674c48ecb47c5b3e3fbac5b5bb43a1e8a403c23d6
 
 build:
   noarch: python
